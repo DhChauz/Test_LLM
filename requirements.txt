@@ -1,0 +1,11 @@
+streamlit
+langchain
+chromadb
+transformers
+datasets
+sentence-transformers
+pymupdf
+python-docx
+textblob
+google-generativeai
+faiss-cpu
